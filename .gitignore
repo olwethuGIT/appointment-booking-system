@@ -1,0 +1,7 @@
+# .NET build outputs and local IDE files
+**/bin/
+**/obj/
+.vs/
+*.user
+*.suo
+**/app.db

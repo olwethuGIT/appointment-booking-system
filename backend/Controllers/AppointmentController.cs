@@ -5,7 +5,7 @@ using Microsoft.AspNetCore.Mvc;
 
 namespace backend.Controllers
 {
-    public class AppointmentController(IBranchService branchService) : BaseApiController
+    public class AppointmentController(IBranchService branchService, IServicesService serviceService) : BaseApiController
     {
         // Branch endpoints will go here
         [HttpPost("branch")]
@@ -29,6 +29,30 @@ namespace backend.Controllers
         public async Task<ActionResult> GetAllBranches()
         {
             return Ok(await branchService.GetAllBranches());
+        }
+
+        // Services endpoints will go here
+        [HttpPost("service")]
+        public async Task<ActionResult> AddService(ServiceDto serviceDto)
+        {
+            var service = new Service
+            {
+                ServiceName = serviceDto.ServiceName,
+                Description = serviceDto.Description,
+                IsActive = serviceDto.IsActive
+            };
+
+            var serviceToReturn = await serviceService.AddService(service);
+
+            if (serviceToReturn != null) return Ok(serviceToReturn);
+
+            return BadRequest("Failed to add a service.");
+        }
+
+        [HttpGet("services")]
+        public async Task<ActionResult> GetAllServices()
+        {
+            return Ok(await serviceService.GetAllServices());
         }
     }
 }

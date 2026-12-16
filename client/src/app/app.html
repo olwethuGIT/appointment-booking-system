@@ -1,1 +1,5 @@
 <h1>{{ title() }}</h1>
+
+@for (service of appointmentsService.servicesList(); track service.id) {
+  <p>{{ service.serviceName }}</p>
+}

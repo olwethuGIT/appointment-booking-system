@@ -1,5 +1,27 @@
-<h1>{{ title() }}</h1>
+<app-nav></app-nav>
+<main class="welcome-shell">
+  <section class="welcome-hero" aria-labelledby="welcome-title">
+    <div class="welcome-photo" role="img" aria-label="Modern bank branch interior"></div>
+    <div class="welcome-accent" aria-hidden="true"></div>
+    <div class="welcome-content">
+      <div class="eyebrow">Banking made easy</div>
+      <h1 id="welcome-title">Book a branch appointment</h1>
+      <p class="intro">Choose a time that works for you.<br />No login or registration needed.</p>
+      <div class="welcome-actions">
+        <app-home-tile
+          icon="▦"
+          title="Book an appointment"
+          description="Choose a service, branch and time."
+        ></app-home-tile>
 
-@for (service of appointmentsService.servicesList(); track service.id) {
-  <p>{{ service.serviceName }}</p>
-}
+        <app-home-tile
+          icon="✓"
+          title="Manage an existing booking"
+          description="Find, reschedule or cancel your appointment."
+        ></app-home-tile>
+      </div>
+    </div>
+    <div class="welcome-trust">◆ &nbsp; Your information is safe and secure with Capitec.</div>
+  </section>
+</main>
+<app-footer></app-footer>

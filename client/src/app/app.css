@@ -1,0 +1,152 @@
+.welcome-shell {
+  width: min(1180px, calc(100% - 40px));
+  margin: 28px auto 42px;
+}
+.welcome-hero {
+  position: relative;
+  min-height: 590px;
+  overflow: hidden;
+  border: 1px solid #e2e6eb;
+  border-radius: 14px;
+  box-shadow: 0 8px 28px rgba(20, 32, 48, 0.12);
+  background: #f7f8fa;
+}
+.welcome-photo {
+  position: absolute;
+  inset: 0 0 0 34%;
+  background-image:
+    linear-gradient(
+      90deg,
+      rgba(255, 255, 255, 0.98) 0%,
+      rgba(255, 255, 255, 0.9) 17%,
+      rgba(255, 255, 255, 0.12) 55%,
+      rgba(255, 255, 255, 0) 100%
+    ),
+    url('/branch-interior.jpg');
+  background-size: cover;
+  background-position: center;
+}
+.welcome-accent {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 58px;
+  height: 58px;
+  background: var(--brand-red);
+  border-bottom-right-radius: 100%;
+}
+.welcome-content {
+  position: relative;
+  z-index: 1;
+  width: min(590px, 65%);
+  padding: 76px 48px 36px;
+}
+.welcome-content h1 {
+  max-width: 490px;
+  font-size: clamp(38px, 5vw, 56px);
+  margin: 12px 0 18px;
+}
+.welcome-content .intro {
+  max-width: 430px;
+  font-size: 18px;
+  color: #283445;
+  line-height: 1.45;
+}
+.welcome-actions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+  margin-top: 54px;
+  max-width: 590px;
+}
+.welcome-action {
+  display: flex;
+  gap: 14px;
+  align-items: flex-start;
+  padding: 20px;
+  min-height: 126px;
+  background: rgba(255, 255, 255, 0.96);
+  border: 1px solid #e5e8ed;
+  border-radius: 12px;
+  box-shadow: 0 5px 18px rgba(20, 32, 48, 0.12);
+  transition: 0.18s ease;
+}
+.welcome-action:hover {
+  transform: translateY(-2px);
+  border-color: var(--brand-red);
+}
+.welcome-action .service-icon {
+  flex: 0 0 auto;
+  font-size: 30px;
+  margin: 0;
+}
+.welcome-action strong {
+  display: block;
+  font-size: 17px;
+  line-height: 1.25;
+  margin: 2px 0 8px;
+}
+.welcome-action p {
+  margin: 0;
+  color: #596575;
+  font-size: 13px;
+  line-height: 1.45;
+}
+.welcome-arrow {
+  color: var(--brand-red);
+  font-size: 23px;
+  margin-left: auto;
+}
+.welcome-trust {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  padding: 17px 30px;
+  background: rgba(255, 255, 255, 0.9);
+  border-top: 1px solid rgba(220, 225, 232, 0.8);
+  font-size: 12px;
+  font-weight: 700;
+  color: #344154;
+}
+@media (max-width: 760px) {
+  .welcome-shell {
+    width: calc(100% - 24px);
+    margin: 16px auto 28px;
+  }
+  .welcome-hero {
+    min-height: 740px;
+  }
+  .welcome-photo {
+    inset: 0;
+    background-image:
+      linear-gradient(
+        180deg,
+        rgba(255, 255, 255, 0.18) 0%,
+        rgba(255, 255, 255, 0.92) 36%,
+        #fff 70%
+      ),
+      url('/branch-interior.jpg');
+    background-position: center top;
+  }
+  .welcome-content {
+    width: 100%;
+    padding: 210px 22px 72px;
+  }
+  .welcome-content h1 {
+    font-size: 39px;
+  }
+  .welcome-content .intro {
+    font-size: 16px;
+  }
+  .welcome-actions {
+    grid-template-columns: 1fr;
+    margin-top: 32px;
+  }
+  .welcome-action {
+    min-height: 104px;
+  }
+  .welcome-trust {
+    padding: 14px 18px;
+  }
+}

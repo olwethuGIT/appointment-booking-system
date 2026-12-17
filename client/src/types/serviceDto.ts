@@ -1,5 +1,5 @@
 export type ServiceDto = {
-  id: string;
+  serviceId: string;
   serviceName: string;
   description: string;
 };

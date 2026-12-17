@@ -1,0 +1,40 @@
+:host {
+  display: block;
+}
+
+.welcome-action {
+  min-height: 104px;
+}
+.welcome-action {
+  display: flex;
+  gap: 14px;
+  align-items: flex-start;
+  padding: 20px;
+  min-height: 126px;
+  background: rgba(255, 255, 255, 0.96);
+  border: 1px solid #e5e8ed;
+  border-radius: 12px;
+  box-shadow: 0 5px 18px rgba(20, 32, 48, 0.12);
+  transition: 0.18s ease;
+}
+.welcome-action:hover {
+  transform: translateY(-2px);
+  border-color: var(--brand-red);
+}
+.welcome-action .service-icon {
+  flex: 0 0 auto;
+  font-size: 30px;
+  margin: 0;
+}
+.welcome-action strong {
+  display: block;
+  font-size: 17px;
+  line-height: 1.25;
+  margin: 2px 0 8px;
+}
+.welcome-action p {
+  margin: 0;
+  color: #596575;
+  font-size: 13px;
+  line-height: 1.45;
+}
